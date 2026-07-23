@@ -16,7 +16,8 @@
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.abhaydesai.veloramobile"
     },
     "web": {
       "output": "static",
@@ -39,6 +40,13 @@
     ],
     "experiments": {
       "typedRoutes": false
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "33af690e-3b76-49c1-a516-54459bb0f1c8"
+      }
+    },
+    "owner": "abhaydesai"
   }
 }
